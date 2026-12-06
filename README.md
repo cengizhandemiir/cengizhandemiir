@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Cengizhan 👋</h1>
 
 <p align="center">
-  Backend & AI engineer — building AI agents and data pipelines for marketing analytics.
+  Backend & AI Engineer at <a href="https://heybooster.ai">Heybooster</a> · Istanbul<br/>
+  Building AI agents and data pipelines for marketing analytics.
 </p>
 
 ### What I work on
@@ -21,4 +22,10 @@
 
 <p>
   <img src="https://streak-stats.demolab.com?user=cengizhandemiir&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
+
+### Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/cengizhandemir/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
 </p>
