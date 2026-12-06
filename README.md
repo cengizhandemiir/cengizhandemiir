@@ -1,0 +1,24 @@
+<h1 align="center">Hi, I'm Cengizhan 👋</h1>
+
+<p align="center">
+  Backend & AI engineer — building AI agents and data pipelines for marketing analytics.
+</p>
+
+### What I work on
+
+- 🤖 **AI agents** — an LLM-powered marketing assistant that answers questions over live ad and analytics data through MCP tools
+- 📊 **Insight engine** — scheduled pipelines that pull Google Ads, Meta, GA4 and more, compute insights and serve them to dashboards
+- 🕵️ **Competitor intelligence** — Meta Ad Library crawling, creative tagging and video analysis
+- ⚙️ **Platform** — a FastAPI monorepo with Celery workers on AWS, backed by MongoDB, Redis and Elasticsearch
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,redis,elasticsearch,aws,docker,linux,githubactions,git&theme=dark" alt="Tech stack" />
+</p>
+
+### Activity
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=cengizhandemiir&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
