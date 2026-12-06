@@ -1,0 +1,14 @@
+name: gitrings
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: cengizhandemiir/gitrings@main
+        with:
+          token: ${{ secrets.GITRINGS_TOKEN }}
