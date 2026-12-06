@@ -24,6 +24,11 @@
   <img src="https://streak-stats.demolab.com?user=cengizhandemiir&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cengizhandemiir/cengizhandemiir/gitrings/gitrings-dark.svg">
+  <img alt="@cengizhandemiir's GitHub years as tree rings" src="https://raw.githubusercontent.com/cengizhandemiir/cengizhandemiir/gitrings/gitrings.svg">
+</picture>
+
 ### Connect
 
 <p>
